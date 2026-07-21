@@ -1,5 +1,5 @@
 <h1 align="center">
-  Hi 👋, It's me MRU (Madan Raj Upadhyay)
+  Hi 👋, It's me Madan Raj Upadhyay
 </h1>
 
 <p align="center">
