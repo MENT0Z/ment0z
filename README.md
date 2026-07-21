@@ -73,21 +73,10 @@ I enjoy **breaking systems, fixing flaws, and building better solutions** throug
   <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=MENT0Z&layout=compact&theme=tokyonight&hide_border=true" width="45%" />
 </p>
 
----
-
-## 🧬 Research Mindset
-> *“Build → Measure → Break → Improve”*  
-I treat every project as an **experiment**, prioritizing:
-- Reproducibility  
-- Performance metrics  
-- Real-world constraints  
-
----
-
 ## 🌐 Connect & Collaborate
 - 🤝 Open to AI research collaboration  
-- 📧 Email: *your email*  
-- 💼 LinkedIn: *your LinkedIn*  
+- 📧 Email: *mrmrupadhyau@gmail.com*  
+- 💼 LinkedIn: *https://www.linkedin.com/in/madan-raj-upadhyay-18b869227*  
 
 ---
 
